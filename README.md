@@ -145,3 +145,8 @@ docker build -t alexbakers/mcp-ipfs .
 ## 📜 License
 
 This MCP server is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/alexbakers-mcp-ipfs).
+
